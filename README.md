@@ -36,7 +36,7 @@ DPO optimizes policy weights straight from preference pairs, which skips reward-
 
 `PyTorch` `TRL` `QLoRA / NF4` `FastAPI` `React + Vite` `SQLite` `CUDA` · MIT
 
-#### [Tarka](https://github.com/preetdhanani/Tarka_browser_agent)
+#### [Tark](https://github.com/preetdhanani/Tark_browser_agent)
 
 An open-source browser agent: Chrome Manifest V3 extension plus a standalone Playwright runner, driving the same agent loop.
 
