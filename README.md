@@ -2,7 +2,7 @@
 
 I build LLM systems that have to survive outside a notebook: preference alignment on hardware you actually own, retrieval pipelines that get measured, and agents that take real actions and log why.
 
-M.Sc. AI & Robotics, Hochschule Hof (Bavaria) · GenAI Engineer at INFINITE Mind GmbH, Munich
+M.Sc. AI & Robotics, Hochschule Hof (Bavaria) · GenAI Engineer (working student) at INFINITE Mind GmbH, Munich, until Nov 2026
 
 [Dhananipreet101@gmail.com](mailto:Dhananipreet101@gmail.com) · [LinkedIn](https://www.linkedin.com/in/prit-dhanani/) · [Hugging Face](https://huggingface.co/Prit84697)
 
@@ -10,9 +10,9 @@ M.Sc. AI & Robotics, Hochschule Hof (Bavaria) · GenAI Engineer at INFINITE Mind
 
 ### What I'm working on
 
-**At INFINITE Mind** - production RAG for enterprise clients (hybrid retrieval, reranking, live monitoring) and alignment pipelines that run fully on-premise, with no external API calls.
+**At INFINITE Mind (until Nov 2026)** - production RAG for enterprise clients (hybrid retrieval, reranking, live monitoring) and alignment pipelines that run fully on-premise, with no external API calls.
 
-**Master's thesis** - agentic AI. Looking for a thesis position from October 2026 at the intersection of LLMs, MLOps and applied AI.
+**Master's thesis** - agentic AI. Looking for a thesis position and working student roles at the intersection of LLMs, MLOps and applied AI.
 
 **Currently curious about** - evaluation that predicts production behaviour instead of flattering the model, multi-agent orchestration, and how much useful reasoning you can get under hard memory and privacy constraints.
 
